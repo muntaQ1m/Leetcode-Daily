@@ -34,4 +34,12 @@
 |  |
 | ------- |
 | [0182-duplicate-emails](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0182-duplicate-emails) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/3884-first-matching-character-from-both-ends) |
+## String
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
