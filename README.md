@@ -30,4 +30,8 @@
 |  |
 | ------- |
 | [0706-design-hashmap](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0706-design-hashmap) |
+## Database
+|  |
+| ------- |
+| [0182-duplicate-emails](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0182-duplicate-emails) |
 <!---LeetCode Topics End-->
