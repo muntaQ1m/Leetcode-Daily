@@ -34,6 +34,7 @@
 |  |
 | ------- |
 | [0182-duplicate-emails](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0182-duplicate-emails) |
+| [0620-not-boring-movies](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0620-not-boring-movies) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 ## Two Pointers
 |  |
