@@ -36,6 +36,7 @@
 | [0182-duplicate-emails](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0182-duplicate-emails) |
 | [0596-classes-with-at-least-5-students](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0596-classes-with-at-least-5-students) |
 | [0620-not-boring-movies](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0620-not-boring-movies) |
+| [0627-swap-sex-of-employees](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0627-swap-sex-of-employees) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 ## Two Pointers
 |  |
