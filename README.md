@@ -4,10 +4,12 @@
 ## Math
 |  |
 | ------- |
+| [0342-power-of-four](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0342-power-of-four) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/3370-smallest-number-with-all-set-bits) |
 ## Bit Manipulation
 |  |
 | ------- |
+| [0342-power-of-four](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0342-power-of-four) |
 | [0476-number-complement](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0476-number-complement) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/3370-smallest-number-with-all-set-bits) |
 ## Array
@@ -70,4 +72,8 @@
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0459-repeated-substring-pattern) |
+## Recursion
+|  |
+| ------- |
+| [0342-power-of-four](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0342-power-of-four) |
 <!---LeetCode Topics End-->
