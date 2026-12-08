@@ -16,10 +16,12 @@
 |  |
 | ------- |
 | [0706-design-hashmap](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0706-design-hashmap) |
+| [0819-most-common-word](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0819-most-common-word) |
 ## Hash Table
 |  |
 | ------- |
 | [0706-design-hashmap](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0706-design-hashmap) |
+| [0819-most-common-word](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0819-most-common-word) |
 ## Linked List
 |  |
 | ------- |
@@ -50,6 +52,7 @@
 | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0151-reverse-words-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0459-repeated-substring-pattern) |
+| [0819-most-common-word](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0819-most-common-word) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
@@ -76,4 +79,8 @@
 |  |
 | ------- |
 | [0342-power-of-four](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0342-power-of-four) |
+## Counting
+|  |
+| ------- |
+| [0819-most-common-word](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0819-most-common-word) |
 <!---LeetCode Topics End-->
