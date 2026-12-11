@@ -17,6 +17,7 @@
 | ------- |
 | [0706-design-hashmap](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0706-design-hashmap) |
 | [0819-most-common-word](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0819-most-common-word) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2295-replace-elements-in-an-array](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/2295-replace-elements-in-an-array) |
@@ -51,6 +52,7 @@
 | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0151-reverse-words-in-a-string) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
@@ -59,6 +61,7 @@
 | [0459-repeated-substring-pattern](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0459-repeated-substring-pattern) |
 | [0819-most-common-word](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0819-most-common-word) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/2255-count-prefixes-of-a-given-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/3561-resulting-string-after-adjacent-removals) |
