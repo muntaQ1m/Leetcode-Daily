@@ -17,6 +17,7 @@
 | ------- |
 | [0706-design-hashmap](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0706-design-hashmap) |
 | [0819-most-common-word](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0819-most-common-word) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2295-replace-elements-in-an-array](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
 |  |
@@ -57,6 +58,7 @@
 | [0459-repeated-substring-pattern](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0459-repeated-substring-pattern) |
 | [0819-most-common-word](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0819-most-common-word) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/2185-counting-words-with-a-given-prefix) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
@@ -73,6 +75,7 @@
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0459-repeated-substring-pattern) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/2185-counting-words-with-a-given-prefix) |
 ## Z Algorithm
 |  |
 | ------- |
