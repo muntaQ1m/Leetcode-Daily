@@ -4,6 +4,7 @@
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0013-roman-to-integer) |
 | [0342-power-of-four](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0342-power-of-four) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/3370-smallest-number-with-all-set-bits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -26,6 +27,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0013-roman-to-integer) |
 | [0706-design-hashmap](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0706-design-hashmap) |
 | [0819-most-common-word](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0819-most-common-word) |
 | [2295-replace-elements-in-an-array](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/2295-replace-elements-in-an-array) |
@@ -59,6 +61,7 @@
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0013-roman-to-integer) |
 | [0151-reverse-words-in-a-string](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0151-reverse-words-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0459-repeated-substring-pattern) |
 | [0819-most-common-word](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0819-most-common-word) |
