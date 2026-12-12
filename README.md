@@ -6,6 +6,7 @@
 | ------- |
 | [0342-power-of-four](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0342-power-of-four) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/3370-smallest-number-with-all-set-bits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -21,6 +22,7 @@
 | [2185-counting-words-with-a-given-prefix](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2295-replace-elements-in-an-array](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/2295-replace-elements-in-an-array) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -113,8 +115,13 @@
 |  |
 | ------- |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1305-all-elements-in-two-binary-search-trees) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Tree
 |  |
 | ------- |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1305-all-elements-in-two-binary-search-trees) |
+## Greedy
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
