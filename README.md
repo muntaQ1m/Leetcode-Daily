@@ -66,6 +66,7 @@
 | [0459-repeated-substring-pattern](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0459-repeated-substring-pattern) |
 | [0819-most-common-word](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0819-most-common-word) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
+| [1844-replace-all-digits-with-characters](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/2255-count-prefixes-of-a-given-string) |
