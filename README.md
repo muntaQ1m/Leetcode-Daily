@@ -108,16 +108,19 @@
 ## Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0098-validate-binary-search-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0098-validate-binary-search-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Binary Search Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0098-validate-binary-search-tree) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Sorting
 |  |
@@ -127,6 +130,7 @@
 ## Binary Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0098-validate-binary-search-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Greedy
