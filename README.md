@@ -38,6 +38,7 @@
 ## Design
 |  |
 | ------- |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0706-design-hashmap](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0706-design-hashmap) |
 ## Hash Function
 |  |
@@ -63,6 +64,7 @@
 | ------- |
 | [0013-roman-to-integer](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0013-roman-to-integer) |
 | [0151-reverse-words-in-a-string](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0151-reverse-words-in-a-string) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0459-repeated-substring-pattern](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0459-repeated-substring-pattern) |
 | [0819-most-common-word](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0819-most-common-word) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
@@ -106,10 +108,12 @@
 ## Tree
 |  |
 | ------- |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Binary Search Tree
 |  |
@@ -123,9 +127,14 @@
 ## Binary Tree
 |  |
 | ------- |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Greedy
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0297-serialize-and-deserialize-binary-tree) |
 <!---LeetCode Topics End-->
