@@ -47,6 +47,7 @@
 ## Database
 |  |
 | ------- |
+| [0176-second-highest-salary](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0176-second-highest-salary) |
 | [0182-duplicate-emails](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0182-duplicate-emails) |
 | [0596-classes-with-at-least-5-students](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0596-classes-with-at-least-5-students) |
 | [0620-not-boring-movies](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0620-not-boring-movies) |
