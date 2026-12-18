@@ -6,6 +6,7 @@
 | ------- |
 | [0013-roman-to-integer](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0013-roman-to-integer) |
 | [0342-power-of-four](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0342-power-of-four) |
+| [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/3370-smallest-number-with-all-set-bits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
@@ -25,6 +26,7 @@
 | [2185-counting-words-with-a-given-prefix](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2295-replace-elements-in-an-array](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/2295-replace-elements-in-an-array) |
+| [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
