@@ -13,12 +13,14 @@
 | ------- |
 | [0342-power-of-four](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0342-power-of-four) |
 | [0476-number-complement](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0476-number-complement) |
+| [1018-binary-prefix-divisible-by-5](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1018-binary-prefix-divisible-by-5) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/3370-smallest-number-with-all-set-bits) |
 ## Array
 |  |
 | ------- |
 | [0706-design-hashmap](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0706-design-hashmap) |
 | [0819-most-common-word](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0819-most-common-word) |
+| [1018-binary-prefix-divisible-by-5](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/2255-count-prefixes-of-a-given-string) |
