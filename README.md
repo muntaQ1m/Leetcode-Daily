@@ -116,6 +116,7 @@
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0098-validate-binary-search-tree) |
+| [0103-binary-tree-zigzag-level-order-traversal](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1325-delete-leaves-with-a-given-value) |
@@ -141,6 +142,7 @@
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0098-validate-binary-search-tree) |
+| [0103-binary-tree-zigzag-level-order-traversal](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1325-delete-leaves-with-a-given-value) |
@@ -151,6 +153,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0103-binary-tree-zigzag-level-order-traversal](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0207-course-schedule](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0207-course-schedule) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Graph Theory
