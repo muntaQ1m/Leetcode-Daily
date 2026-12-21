@@ -72,6 +72,7 @@
 | [0013-roman-to-integer](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0013-roman-to-integer) |
 | [0151-reverse-words-in-a-string](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0151-reverse-words-in-a-string) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [0459-repeated-substring-pattern](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0459-repeated-substring-pattern) |
 | [0819-most-common-word](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0819-most-common-word) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
@@ -84,6 +85,7 @@
 ## Stack
 |  |
 | ------- |
+| [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
@@ -118,6 +120,7 @@
 | [0098-validate-binary-search-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0098-validate-binary-search-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1325-delete-leaves-with-a-given-value) |
 ## Depth-First Search
@@ -144,6 +147,7 @@
 | [0098-validate-binary-search-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0098-validate-binary-search-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/1325-delete-leaves-with-a-given-value) |
 ## Greedy
