@@ -54,6 +54,7 @@
 | [0176-second-highest-salary](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0176-second-highest-salary) |
 | [0182-duplicate-emails](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0182-duplicate-emails) |
 | [0184-department-highest-salary](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0184-department-highest-salary) |
+| [0196-delete-duplicate-emails](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0196-delete-duplicate-emails) |
 | [0511-game-play-analysis-i](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0511-game-play-analysis-i) |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [0596-classes-with-at-least-5-students](https://github.com/muntaQ1m/Leetcode-Daily/tree/master/0596-classes-with-at-least-5-students) |
